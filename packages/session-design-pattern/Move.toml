@@ -1,0 +1,6 @@
+[package]
+name = "AftermathSessionDesignPattern"
+edition = "2024"
+
+[addresses]
+session_design_pattern = "0x0"
